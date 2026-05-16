@@ -1,5 +1,11 @@
 # Known Issues
 
+## Currently in the works
+- **Rest In Pistons** - showing under Pet Battles instead of Battle for Azeroth exploration achievement
+- **Tracked achievement visibility** - tracked achievements not showing in All Objectives panel
+- **Zone dropdown** - dropdown should list all zones. Currently only show Current Zone and All.
+
+
 ## Data Verification Needed
 
 - **Shattrath City skyriding races [18679-18687]** — mapIDs are pending
@@ -8,7 +14,7 @@
   in-game verify
 - **Coordinate accuracy** — some zone entries may need a verification pass
   to confirm x/y coords are correct
-- **Rest In Pistons** - showing under Pet Battles instead of Battle for Azeroth exploration achievement
+
 
 
 ## Recurring Bug Pattern to Watch For
