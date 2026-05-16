@@ -1,18 +1,15 @@
 # Features In Progress
 
 ## UI
-- Filters panel
-- "Current zone" button
-- Min/max collapse for the main window
-- Search by achievement name
+- `/gp next` command refinements (shipped basic version in v2.2.0)
 
 ## Data
-- Coordinate verification pass across existing zone data
+- Coordinate verification pass -- Dragon Isles entries all need in-game verify
 - Skyriding race criteria verification
+- Tour of Duty: The Azure Span ID confirmation
 - World Events: Midsummer Fire Festival
 - World Events: Hallow's End
 - World Events: Winter Veil
-- Remaining Kalimdor zones (verify against Achievements.lua before building)
 
 ## Meta
 - "What A Long Strange Trip It's Been" meta-achievement
