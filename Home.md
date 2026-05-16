@@ -2,7 +2,7 @@
 
 A World of Warcraft addon that tracks achievement progress and guides players through completions zone by zone, with TomTom waypoints.
 
-**Current version:** v2.5.0  
+**Current version:** v2.6.0  
 **Repository:** [GuidePost on GitHub](https://github.com/roameeo/GuidePost)
 
 ---
