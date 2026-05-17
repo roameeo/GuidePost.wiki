@@ -15,9 +15,6 @@
 
 ## Recurring Bug Pattern to Watch For
 
-- **`GameTooltip:SetText` boolean gotcha** -- WoW's C API requires numeric
-  floats, not booleans, for the `wrapText` argument. Always pass `1` not
-  `true`. Has bitten us multiple times across MainFrame.lua.
 
 ## Recently Fixed
 

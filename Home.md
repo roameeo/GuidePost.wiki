@@ -27,7 +27,9 @@ A World of Warcraft addon that tracks achievement progress and guides players th
 
 ## Quick Notes
 
-- Horde-only achievements are skipped for now
+- Horde-specific achievements are a work in progress as of v2.4.0; faction filtering is automatic
 - Unobtainable Feats of Strength are skipped; dungeon/raid achievements are kept
-- Namespace: `GuidePostNS`
+- Namespace: `GuidePost`
+    - As of `2.6.0`: Updated from global namespace `GuidePostNS` to using the provided addon namespace. Modern standard practice is to utilize this pre-generated table rather than declaring a global variable to avoid polluting the global namespace.
+    - Documentation: [Using the AddOn namespace](https://warcraft.wiki.gg/wiki/Using_the_AddOn_namespace)
 - Required dependency: TomTom
